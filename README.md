@@ -75,8 +75,8 @@ No activity tracked
 <h3 align="left">Recent Activity:</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#6599](https://github.com/2dust/v2rayNG/pull/6599) in [2dust/v2rayNG](https://github.com/2dust/v2rayNG)
-2. 🗣 Commented on [#10793](https://github.com/2dust/v2rayN/pull/10793#issuecomment-7496964544) in [2dust/v2rayN](https://github.com/2dust/v2rayN)
+1. 🗣 Commented on [#10598](https://github.com/2dust/v2rayN/pull/10598#issuecomment-7649199076) in [2dust/v2rayN](https://github.com/2dust/v2rayN)
+2. 🎉 Merged PR [#10825](https://github.com/2dust/v2rayN/pull/10825) in [2dust/v2rayN](https://github.com/2dust/v2rayN)
 <!--END_SECTION:activity-->
 
 <h3 align="left">GitHub Extra Pins:</h3>
