@@ -75,8 +75,8 @@ No activity tracked
 <h3 align="left">Recent Activity:</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10905](https://github.com/2dust/v2rayN/pull/10905) in [2dust/v2rayN](https://github.com/2dust/v2rayN)
-2. 🎉 Merged PR [#6599](https://github.com/2dust/v2rayNG/pull/6599) in [2dust/v2rayNG](https://github.com/2dust/v2rayNG)
+1. 🔒 Closed issue [#61](https://github.com/aleksandr-miheichev/v2rayN-oldos/issues/61) in [aleksandr-miheichev/v2rayN-oldos](https://github.com/aleksandr-miheichev/v2rayN-oldos)
+2. 🗣 Commented on [#61](https://github.com/aleksandr-miheichev/v2rayN-oldos/issues/61#issuecomment-8101574214) in [aleksandr-miheichev/v2rayN-oldos](https://github.com/aleksandr-miheichev/v2rayN-oldos)
 <!--END_SECTION:activity-->
 
 <h3 align="left">GitHub Extra Pins:</h3>
